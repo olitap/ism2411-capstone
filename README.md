@@ -1,6 +1,6 @@
 # ISM2411 Capstone — IT Help Desk Tickets Analysis
 
-[![Capstone video](https://www.youtube.com/watch?v=weXnc2JQlsU)
+[![Capstone video](https://img.youtube.com/vi/weXnc2JQlsU/0.jpg)](https://www.youtube.com/watch?v=weXnc2JQlsU)
 
 ## How to run it
 1. Install required packages: `pip install pandas matplotlib seaborn`
